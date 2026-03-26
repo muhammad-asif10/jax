@@ -1,37 +1,4 @@
-<svg width="400" height="335" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"> <defs>
-    <style>
-      /* <![CDATA[ */
-      .matrix-label {
-        font-size: 12px;
-        font-weight: bold;
-        text-anchor: middle; /* Center text */
-        fill: #333;
-      }
-      .cell {
-        stroke: #ccc; /* Light grey border */
-        stroke-width: 0.5;
-      }
-      .placeholder-cell {
-        fill: #f0f0f0; /* Default placeholder color */
-      }
-      .highlighted-result-cell { /* Using this for C block */
-         fill: hsl(270, 90%, 70%); /* Bright purple */
-         stroke: hsl(270, 50%, 50%); /* Darker purple stroke */
-      }
-      /* ]]> */
-    </style>
-  </defs>
-
-  <text id="label-a" class="matrix-label">A (6x16 tiles)</text>
-  <text id="label-b" class="matrix-label">B (16x16 tiles)</text>
-  <text id="label-c" class="matrix-label">C = A @ B (6x16 tiles)</text>
-
-  <g id="matrix-a"></g>
-  <g id="matrix-b"></g>
-  <g id="matrix-c"></g>
-
-  <script>
-    //<![CDATA[ // Start CDATA section marker
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="335" font-family="sans-serif"><defs><style>.cell{stroke:#ccc;stroke-width:.5}.placeholder-cell{fill:#f0f0f0}.highlighted-result-cell{fill:#b26ef7;stroke:#7f40bf}</style></defs><text id="label-a" class="matrix-label">A (6x16 tiles)</text><text id="label-b" class="matrix-label">B (16x16 tiles)</text><text id="label-c" class="matrix-label">C = A @ B (6x16 tiles)</text><script>//<![CDATA[ // Start CDATA section marker
 
     // --- Configuration ---
     const rowsA = 6;
@@ -177,7 +144,4 @@
         }
     }
 
-    //]]> // End CDATA section marker
-  </script>
-
-</svg>
+    //]]>// End CDATA section marker</script></svg>
